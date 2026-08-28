@@ -17,3 +17,9 @@ Build and query an interlinked Markdown knowledge base. Prefer small durable not
 6. When querying, cite the notes used and distinguish direct evidence from synthesis.
 
 Do not silently overwrite conflicting facts; preserve the conflict and request resolution when needed.
+
+<!-- JIT-HARNESS:START -->
+## Harness contract
+
+For runtime adaptation or benchmarking, read [docs/JIT-HARNESS.md](docs/JIT-HARNESS.md) and validate [harness/manifest.json](harness/manifest.json). Treat the manifest as a planning and verification contract, not as authority to invoke tools. Preserve the skill's existing approval boundaries, stop on permission ambiguity, and do not claim successful execution without re-reading the resulting artifact or state.
+<!-- JIT-HARNESS:END -->
